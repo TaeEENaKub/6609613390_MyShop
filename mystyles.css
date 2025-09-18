@@ -1,0 +1,87 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #E0F7FA;
+  color: #333;
+}
+h1 {
+  text-align: center;
+  background-color: #0099cc;
+  color: white;
+  padding: 20px;
+}
+p {
+  text-align: center
+}
+h2 {
+  color: #006699;
+  margin: 20px 20px 10px;
+}
+video {
+  display: block;
+  margin: 0 auto 20px;
+  border: 3px solid #ccc;
+  border-radius: 8px;
+  background-color: #000;
+  max-width: 90%;
+}
+.products {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.product {
+  display: inline-block;
+  width: 260px;
+  margin: 15px;
+  padding: 10px;
+  background-color: white;
+  border: 3px solid #ddd;
+  border-radius: 10px;
+  vertical-align: top;
+}
+.product img {
+  width: 100%;
+  height: auto;
+  border: 3px solid #ccc;
+  border-radius: 6px;
+}
+.product h3 {
+  margin: 10px 0 5px;
+  color: #006699;
+}
+.price {
+  font-weight: bold;
+  color: #cc0000;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  background-color: #eee;
+  color: #555;
+}
+footer a {
+  color: #0066cc;
+}
+nav {
+  background-color: #0099cc;
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: #006699;
+  color: white;
+}
